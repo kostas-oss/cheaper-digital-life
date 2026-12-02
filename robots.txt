@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://kostas-oss.github.io/cheaper-digital-life/sitemap.xml
